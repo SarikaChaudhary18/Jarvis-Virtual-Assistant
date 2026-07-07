@@ -1,6 +1,6 @@
 # 🎙️ Jarvis Virtual Assistant
 
-Jarvis is a voice-controlled virtual assistant written in Python. It features both a traditional CLI terminal interface and a modern, premium **web-based GUI dashboard**. 
+Jarvis is a voice-controlled virtual assistant written in Python featuring a modern, premium **web-based GUI dashboard**.
 
 Jarvis listens to your voice commands, performs system actions (like opening Google, YouTube, and social media), fetches the latest news headlines, plays tracks from a custom music library, and leverages OpenAI's GPT models to chat and answer queries.
 
@@ -53,8 +53,6 @@ Jarvis Virtual Assistant/
 ├── templates/
 │   └── index.html           # Glassmorphic Web GUI Frontend
 ├── app.py                   # Flask Backend Web Server
-├── main.py                  # CLI Terminal Assistant (Voice Only)
-├── client.py                # OpenAI testing scratch file
 ├── musiclibrary.py          # Custom Music Library Tracks Map
 ├── requirements.txt         # Project Dependency list
 ├── .env.example             # Environment Variables template
@@ -67,7 +65,7 @@ Jarvis Virtual Assistant/
 
 ## 🌟 Key Features
 
-- **Double Interface**: Operate Jarvis via voice commands in the terminal, or use the interactive web browser dashboard.
+- **Web Dashboard**: An interactive, premium web browser dashboard to chat with and control Jarvis.
 - **Voice Recognition**: Real-time voice processing using Google Speech Recognition.
 - **Text-to-Speech**: Responds back using Google Text-to-Speech (`gTTS`) and `pygame` audio engine.
 - **Web Navigation**: Auto-opens sites (Google, YouTube, Facebook, Instagram).
@@ -144,17 +142,8 @@ pip install -r requirements.txt
 
 ## 💻 Running the Assistant
 
-Jarvis can be run in two modes:
-
-### Option A: Terminal CLI (Voice Only)
-Listen and speak directly through the terminal console:
-```bash
-python main.py
-```
-
-### Option B: Web-Based GUI Dashboard
-Interact through a beautiful dark-themed web panel:
+Start the Jarvis backend web server:
 ```bash
 python app.py
 ```
-Once the server starts, navigate to `http://127.0.0.1:5000` in your web browser.
+Once the server starts, navigate to `http://127.0.0.1:5000` in your web browser to access the glassmorphic dark-mode control center!
