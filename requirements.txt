@@ -1,0 +1,8 @@
+speechrecognition
+pyttsx3
+requests
+openai
+gTTS
+pygame
+python-dotenv
+flask
